@@ -1,0 +1,20 @@
+{
+  "name": "vectorgrep",
+  "package": "vectorgrep",
+  "version": "1.0.0",
+  "title": "مكتبة vectorgrep للغة APL",
+  "description": "مكتبة vectorgrep للغة APL. كلمات عربية للغة APL تلف حزمة vectorgrep.",
+  "entry": "vectorgrep_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vectorgrep"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vectorgrep"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vectorgrep"
+}
